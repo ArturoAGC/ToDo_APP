@@ -1,0 +1,139 @@
+.toDo_conteiner{
+    background-color: rgba(138, 82, 160, 0.459);
+    text-align: center;     /*Texto Alineado al centro*/
+    max-width: 400px;       /*Tamaño  del contenedor*/
+    margin: 20px auto;      /* Centra el div horizontalmente */
+    border-radius: 10px;    /*Borde redondo*/
+
+    display: flex;          /*Activa Flexbox para organizar elementos*/
+    flex-direction: column; /*Coloca los elementos en columna (uno debajo del otro)*/
+    gap: 1rem;              /*Espacio uniforme entre los elementos internos*/
+    padding: 20px;          /*Espacio interno dentro del contenedor*/
+}
+
+/*Titulo avanza y fraccion*/
+.avanza{
+    background-color: rgba(69, 138, 207, 0.333);
+    border-radius: 10px;
+    text-align: left;
+    padding: 20px;
+}
+.titulo-avanza {
+    margin: 0 0 5px 0;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;            /* Activa flexbox */
+    justify-content: center;  /* Centra horizontalmente */
+    align-items: center;      /* Centra verticalmente */
+    background-color: aliceblue;
+
+}
+/* Circulo Fracciones*/
+.fractions-circle{
+    width: 80px;
+    height: 80px;
+    border: none;
+    outline: none;
+    display: flex;            /* Activa flexbox */
+    justify-content: center;  /* Centra horizontalmente */
+    align-items: center;      /* Centra verticalmente */
+    border-radius: 50%;
+    background-color: blueviolet;
+}
+
+/*Barra progreso*/
+progress {
+    width: 100%;
+    height: 20px;
+}
+progress {
+    width: 300px;
+    height: 20px;
+    -webkit-appearance: none;
+    appearance: none;
+    border: none;
+}
+progress::-webkit-progress-bar {
+    background-color: #ddd;
+    border-radius: 10px;   /* redondea el fondo */
+}
+progress::-webkit-progress-value {
+    background-color: #8e44ad;
+    border-radius: 10px;   /* redondea la barra que avanza */
+}
+progress::-moz-progress-bar {
+    background-color: #8e44ad;
+    border-radius: 10px;   /* Firefox */
+}
+
+/*Barra nueva tarea*/
+.task-input {
+    display: flex;
+    align-items: center;
+    gap: 1px; /* ← esta propiedad separa los elementos */
+    
+}
+.task-input input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+}
+.btn-circle {
+    width: 50px;
+    height: 50px;
+    border: none;
+    outline: none;
+    display: flex;            /* Activa flexbox */
+    justify-content: center;  /* Centra horizontalmente */
+    align-items: center;      /* Centra verticalmente */
+    border-radius: 50%;
+    background-color: rgba(188, 120, 228, 0.533);
+    margin-left: 10px;
+    transition: background-color 0.2s ease; /* suaviza el efecto */
+}
+.btn-circle:hover {
+    background-color: rgba(150, 90, 200, 0.7); /* un poco más oscuro */
+    cursor: pointer;
+}
+
+/*Lista de tareas*/
+.list {
+    display: flex;    
+    border-radius: 20px;
+    background-color: #8e44ad;
+    display: flex;            /* Activa flexbox */
+    justify-content: center;
+    align-items: center;      /* Centra verticalmente */
+
+}
+.titulo-tarea{
+
+    color: #ffffff;
+}
+.btn-editar {
+    width: 10%;
+    height: 10%;
+    border: none;
+    outline: none;
+    display: flex;            /* Activa flexbox */
+    justify-content: center;  /* Centra horizontalmente */
+    align-items: center;      /* Centra verticalmente */
+    border-radius: 50%;
+    background-color: rgba(209, 173, 10, 0.533);
+
+    transition: background-color 0.2s ease; /* suaviza el efecto */
+}
+.btn-eliminar {
+    width: 10%;
+    height: 10%;
+    border: none;
+    outline: none;
+    display: flex;            /* Activa flexbox */
+    justify-content: center;  /* Centra horizontalmente */
+    align-items: center;      /* Centra verticalmente */
+    border-radius: 50%;
+    background-color: rgba(209, 173, 10, 0.533);
+    
+    transition: background-color 0.2s ease; /* suaviza el efecto */
+}

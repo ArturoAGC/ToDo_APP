@@ -1,0 +1,4 @@
+dbcon.php
+/vendor/
+/node_modules/
+/.env
